@@ -1,0 +1,4 @@
+interface:
+  display_name: "小猿 S1 → BOOX 安全刷机"
+  short_description: "审查并安全执行小猿 S1 到 BOOX 系统的刷写与回退"
+  default_prompt: "使用 $flash-xiaoyuan-s1-to-boox 审查这台小猿 S1，并按安全护栏协助刷入 BOOX 系统。"
