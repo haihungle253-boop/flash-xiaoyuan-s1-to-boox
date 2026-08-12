@@ -1,0 +1,35 @@
+# Firmware, archives, executables, and extracted device images
+*.img
+*.bin
+*.mbn
+*.elf
+*.raw
+*.sparse
+*.zip
+*.7z
+*.rar
+*.upx
+*.apk
+*.exe
+*.bat
+*.cmd
+
+# Device-specific secrets, backups, and reports
+*.key
+*.pem
+adbkey*
+.android/
+backups/
+restore/
+private/
+device-reports/
+audit-output/
+incoming-audit/
+logs/
+output/
+
+# Local tooling
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

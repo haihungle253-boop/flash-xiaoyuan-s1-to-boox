@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "variant": "validated-boox-4.2-s1-a-slot",
+  "images": [
+    {
+      "role": "boot_a",
+      "relativePath": "boot_a.img",
+      "size": 100663296,
+      "sha256": "B7387618959C897CC340C930330ECDEA1DD3188094B64B6456F63E1A7E75F0DE"
+    },
+    {
+      "role": "dtbo_a",
+      "relativePath": "dtbo.img",
+      "size": 25165824,
+      "sha256": "B592DEEBAA28DF0660B2DF13C761EF20B40D8F425F3DE5FFD58FF6A37562E5C6"
+    },
+    {
+      "role": "vbmeta_a_source",
+      "relativePath": "vbmeta.img",
+      "size": 65536,
+      "sha256": "514B53B227CE5C401581414AE3A85A61159B58C4CEA101FF02F568A1F5776E3B"
+    },
+    {
+      "role": "vbmeta_system_a",
+      "relativePath": "vbmeta_system.img",
+      "size": 65536,
+      "sha256": "4FD676E9E4538C11AC183ABE1A2748944E3E943543C6C9F78397E4F691D9684F"
+    },
+    {
+      "role": "super",
+      "relativePath": "super.img",
+      "size": 4294967296,
+      "sha256": "12F7E6074281319485387E117ED31876022A91E6783317627EF840FE8B0511C7"
+    }
+  ]
+}
